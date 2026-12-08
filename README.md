@@ -1,21 +1,17 @@
-# Evakuace pod lupou
+# Statistika pro bezpečnost a ochranu obyvatelstva
 
-- [Cvičení](https://honzahejda.github.io/Statistika/)
+- [Cvičení v Jamovi](https://honzahejda.github.io/Statistika/)
 - [Domácí projekt](https://honzahejda.github.io/Statistika/projekt.html)
-- [Učitelský přehled](https://honzahejda.github.io/Statistika/ucitel.html)
+- [Přehled pro vyučujícího](https://evakuace.biomechlab-9951.chatgpt.site/ucitel)
 
-## Nejjednodušší vstup
+Společné cvičení se věnuje evakuaci. Nový domácí projekt **Výběr filtrace vody pro nouzové zásobování** porovnává zákal před a po filtraci, účinnost tří typů filtrů a vztah objemu vody k době filtrace.
 
-Student při prvním vstupu zadá pouze jméno a příjmení. Systém mu automaticky přidělí vlastní projekt, číselný kód a heslo a projekt hned otevře. Student si přístupové údaje stáhne. Pro návrat použije volbu Už mám kód a heslo.
+Student vyplní jméno a příjmení a dostane vlastní syntetická data, přístupový kód a heslo pro návrat. Nepotřebuje e-mail ani účet ChatGPT. Pokles zákalu si vypočítá v Jamovi, doplní párový t-test, Welchovu ANOVU, Games–Howellova porovnání a Pearsonovu korelaci, na webu vyplní výsledky a nahraje projekt .omv.
 
-Vyučující nemusí vkládat seznam ani rozesílat e-maily. Každá registrace vytváří samostatný projekt; stejné jméno nikdy automaticky nevydá přístup k cizí práci. Jméno není ověřením totožnosti. Při ztrátě údajů kontaktuje student vyučujícího. Registraci lze uzavřít v učitelském nastavení.
+Hodnocení: 70 bodů za číselné a strukturované odpovědi, 30 bodů za tři slovní části. Známky: A od 90, B od 80, C od 70, D od 60, E od 50; jinak F. Student uvidí body a známku až po schválení vyučujícím.
 
-Volitelné předem připravené seznamy a původní dlouhé kódy jsou nadále podporované. Číslo 99 zůstává vyhrazené pro zkoušku vyučujícího, běžná automatická registrace jej přeskočí.
+Slovní odpovědi vyučující exportuje do ChatGPT a návrhy hodnocení importuje zpět. Web nevolá žádné placené AI API. Návrhy lze upravit a schválit jednotlivě nebo hromadně. Soubor OMV a grafy kontroluje vyučující.
 
-## Projekt a hodnocení
+Existující projekty zachovávají původní zadání, data i práci. Data jsou pouze výuková; pokles zákalu neprokazuje pitnost vody.
 
-Student stáhne CSV, provede analýzu v Jamovi a odevzdá odpovědi a soubor .omv na webu. Číselná část se vyhodnotí automaticky. Vyučující exportuje slovní odpovědi do tohoto chatu a vrácené návrhy importuje zpět. Placené AI API se nevolá. Obsah OMV a grafy je nutné zkontrolovat zvlášť.
-
-Student uvidí body 0–100, známku A–F a komentáře až po schválení vyučujícím. Import návrhů sám nic nezveřejňuje, změněná odevzdání a schválené projekty se přeskočí.
-
-Veřejný repozitář neobsahuje skutečný seznam studentů, hesla, přihlašovací tokeny, odevzdání ani hodnocení.
+Veřejný repozitář obsahuje studentské stránky. Studentské odpovědi, hesla, nahrané soubory a hodnocení do něj nepatří.
