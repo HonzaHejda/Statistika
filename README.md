@@ -1,22 +1,21 @@
 # Evakuace pod lupou
 
-Výukové cvičení a domácí projekt pro Bezpečnost a ochranu obyvatelstva.
-
 - [Cvičení](https://honzahejda.github.io/Statistika/)
 - [Domácí projekt](https://honzahejda.github.io/Statistika/projekt.html)
 - [Učitelský přehled](https://honzahejda.github.io/Statistika/ucitel.html)
 
-Student dostane osobní kód od vyučujícího, stáhne vlastní CSV, provede analýzu v Jamovi a na webu odevzdá odpovědi a soubor .omv. Konečné skóre 0–100 a známku A–F schvaluje vyučující. Do schválení nejsou studentovi dostupné body ani komentáře.
+## Nejjednodušší vstup
 
-## Předhodnocení bez placeného API
+Student při prvním vstupu zadá pouze jméno a příjmení. Systém mu automaticky přidělí vlastní projekt, číselný kód a heslo a projekt hned otevře. Student si přístupové údaje stáhne. Pro návrat použije volbu Už mám kód a heslo.
 
-1. V učitelském přehledu exportujte vybraná odevzdání pro ChatGPT (nejvýše 100 v balíčku).
-2. Nahrajte JSON do tohoto chatu a požádejte o předhodnocení podle přiložených rubrik a importní soubor podle responseTemplate.
-3. Soubor s návrhy nahrajte zpět do učitelského přehledu, zobrazte náhled a potvrďte import.
-4. Zkontrolujte návrhy, upravte případné body a teprve poté schvalte známky.
+Vyučující nemusí vkládat seznam ani rozesílat e-maily. Každá registrace vytváří samostatný projekt; stejné jméno nikdy automaticky nevydá přístup k cizí práci. Jméno není ověřením totožnosti. Při ztrátě údajů kontaktuje student vyučujícího. Registraci lze uzavřít v učitelském nastavení.
 
-Export obsahuje odpovědi, referenční výpočty a rubriky. Neobsahuje jména z evidence, přístupové kódy ani soubory OMV. Volné texty mohou obsahovat osobní údaje vložené studentem; před sdílením je případně redigujte. Obsah OMV a grafy se kontrolují zvlášť. Přímé volání placeného AI API bylo odstraněno.
+Volitelné předem připravené seznamy a původní dlouhé kódy jsou nadále podporované. Číslo 99 zůstává vyhrazené pro zkoušku vyučujícího, běžná automatická registrace jej přeskočí.
 
-Import ukládá jen slovní návrhy. Číselné skóre nemění. Změněná odevzdání a schválené projekty se přeskočí, shodné návrhy se neduplikují. Samotný import žádnou známku nezveřejňuje.
+## Projekt a hodnocení
 
-Veřejný repozitář obsahuje pouze veřejné stránky a cvičná data; studentská odevzdání a hodnocení se do něj neukládají.
+Student stáhne CSV, provede analýzu v Jamovi a odevzdá odpovědi a soubor .omv na webu. Číselná část se vyhodnotí automaticky. Vyučující exportuje slovní odpovědi do tohoto chatu a vrácené návrhy importuje zpět. Placené AI API se nevolá. Obsah OMV a grafy je nutné zkontrolovat zvlášť.
+
+Student uvidí body 0–100, známku A–F a komentáře až po schválení vyučujícím. Import návrhů sám nic nezveřejňuje, změněná odevzdání a schválené projekty se přeskočí.
+
+Veřejný repozitář neobsahuje skutečný seznam studentů, hesla, přihlašovací tokeny, odevzdání ani hodnocení.
